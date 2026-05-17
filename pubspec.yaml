@@ -1,0 +1,28 @@
+name: study_helper
+description: 个人学习效率小助手
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.1
+  path_provider: ^2.1.2
+  uuid: ^4.2.2
+  intl: ^0.19.0
+  audioplayers: ^6.6.0
+  #fl_chart: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/tick.wav
+    - assets/complete.wav
